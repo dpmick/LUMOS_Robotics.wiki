@@ -1,17 +1,17 @@
 # Theme 1- South Pole Multi-purpose Rover
-## Performance goals
+### Performance goals
 * unpressurized mobility for human crew
 * support high priority science on the Moon
 * provide reconnaissance of future human landing sites
-*demonstrate technologies and capabilities needed for human exploration
-*deploy infrastructure used for later human missions
-*perform other risk reduction activities before the next human lunar landing in 2024
-## Constraints
+* demonstrate technologies and capabilities needed for human exploration
+* deploy infrastructure used for later human missions
+* perform other risk reduction activities before the next human lunar landing in 2024
+### Constraints
 * two-person unpressurized rover during a ~6-day mission
 * 300kg
 * $300M
 
-# Important Dates:
+## Important Dates:
 
 * March 5, 2020-   Deadline to submit proposals and videos
 * March 30, 2020-  Teams are notified of their Selection Status
